@@ -4,8 +4,9 @@ Run sshd in the job environment for interactive debugging, reachable as a Tor on
 
 * Add the action to your job.
   ```yaml
-  - uses: mmilata/runner-ssh-action@v1
+  - uses: mmilata/sshd-onion-action@v1
   ```
+  Please note that this [installs Nix](https://github.com/cachix/install-nix-action) if the runner doesn't have it.
 * Start the workflow.
 * Wait for the onion address to appear in the workflow log.
 * Connect from your workstation using the command from previous step and do the debugging. Tor needs to be installed and running.
